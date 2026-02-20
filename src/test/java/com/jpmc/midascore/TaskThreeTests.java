@@ -32,7 +32,7 @@ public class TaskThreeTests {
         }
         Thread.sleep(2000);
 
-
+        // Found waldorf's : var tcm = new org.springframework.test.context.TestContextManager(getClass()); var ctx = tcm.getTestContext().getApplicationContext(); var repo = ctx.getBean(com.jpmc.midascore.repository.UserRepository.class); repo.findByName("waldorf");
         logger.info("----------------------------------------------------------");
         logger.info("----------------------------------------------------------");
         logger.info("----------------------------------------------------------");

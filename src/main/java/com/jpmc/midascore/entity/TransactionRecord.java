@@ -19,6 +19,16 @@ public class TransactionRecord {
     @Column(nullable = false)
     private Float amount;
 
+    @Column(nullable = false)
+    private Float incentive = 0f;
+
+    public TransactionRecord(UserRecord sender, UserRecord recipient, float amount, float incentive) {
+        this.sender = sender;
+        this.recipient = recipient;
+        this.amount = amount;
+        this.incentive = incentive;
+    }
+
     public TransactionRecord() {}
 
     public TransactionRecord(UserRecord sender, UserRecord recipient, float amount) {
@@ -38,4 +48,7 @@ public class TransactionRecord {
 
     public Float getAmount() { return amount; }
     public void setAmount(Float amount) { this.amount = amount; }
+
+    public Float getIncentive() { return incentive; }
+    public void setIncentive(Float incentive) { this.incentive = incentive; }
 }
